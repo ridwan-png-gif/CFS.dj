@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Font Awesome 4.7 (classes fa ...) — cohérent avec le HTML ci-dessous -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <title>Centre de formation de stade</title>
+</head>
+<body>
+  <!-- lien "skip" pour les utilisateurs au clavier / lecteurs d'écran -->
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <!-- Logo + nom -->
+      <div class="logo">
+        <img src="logo.jpeg" alt="Logo du Centre de formation de stade" />
+        <span class="site-name">Centre de formation de stade</span>
+      </div>
+
+      <!-- bouton menu pour mobile (accessible) -->
+      <button class="nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Ouvrir le menu">
+        <i class="fa fa-bars" aria-hidden="true"></i>
+        <span class="sr-only">Menu</span>
+      </button>
+
+      <!-- Menu principal -->
+      <nav id="primary-navigation" class="menu-bar" aria-label="Menu principal">
+        <ul>
+          <li class="active">
+            <a href="#"><i class="fa fa-home" aria-hidden="true"></i><span>Accueil</span></a>
+          </li>
+
+          <!-- Dropdown accessible avec <details> -->
+          <li>
+            <details>
+              <summary><i class="fa fa-user" aria-hidden="true"></i><span>À propos</span></summary>
+              <ul class="sub-menu">
+                <li><a href="#">Mission</a></li>
+                <li><a href="#">Vision</a></li>
+                <li><a href="#">Équipe</a></li>
+              </ul>
+            </details>
+          </li>
+
+          <li>
+            <details>
+              <summary><i class="fa fa-clone" aria-hidden="true"></i><span>Services</span></summary>
+              <ul class="sub-menu">
+                <li>
+                  <details>
+                    <summary>Formation initiale</summary>
+                    <ul>
+                      <li><a href="#">Bac pro - Mécanique</a></li>
+                      <li><a href="#">Bac pro - IRT</a></li>
+                      <li><a href="#">Bac pro - IME</a></li>
+                    </ul>
+                  </details>
+                </li>
+                <li>
+                  <details>
+                    <summary>Formation continue</summary>
+                    <ul>
+                      <li><a href="#">Mécanique</a></li>
+                      <li><a href="#">IRT</a></li>
+                      <li><a href="#">IME</a></li>
+                    </ul>
+                  </details>
+                </li>
+              </ul>
+            </details>
+          </li>
+
+          <li><a href="Inscription/"><i class="fa fa-user-plus" aria-hidden="true"></i><span>Inscription</span></a></li>
+          <li><a href="#contact"><i class="fa fa-phone" aria-hidden="true"></i><span>Contact</span></a></li>
+          <li><a href="login-form"><i class="fa fa-sign-in" aria-hidden="true"></i><span>Connexion</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" role="main">
+    <section class="home" aria-labelledby="mot-directeur">
+      <div class="home-infos">
+        <h1 id="mot-directeur">Mot du directeur</h1>
+        <img src="imag3.jpeg" alt="Ahmed Mohamed Ahmed, directeur" class="director-photo" />
+        <p>
+          Bonjour et bienvenue sur notre site du Centre de Formation Professionnelle. En tant que directeur, je suis ravi de vous accueillir et de vous présenter nos programmes de formation de haute qualité. Que vous soyez un étudiant en quête de nouvelles compétences ou un professionnel cherchant à se perfectionner, notre équipe dévouée est là pour vous accompagner dans votre parcours vers la réussite professionnelle. Explorez nos offres de formation et n'hésitez pas à nous contacter pour toute question ou demande d'information.
+        </p>
+        <p><strong>Ahmed Mohamed Ahmed</strong></p>
+      </div>
+    </section>
+
+    <section class="services" aria-labelledby="services-title">
+      <h2 id="services-title" class="title">Les services du centre</h2>
+      <p class="sub-title">Perfectionner le lieu d'apprentissage est notre qualité</p>
+
+      <div class="list-services">
+        <article class="box" aria-labelledby="s1">
+          <h3 id="s1">Mécanique - Automobile</h3>
+          <p>Bienvenue dans notre département de Mécanique Automobile...</p>
+        </article>
+
+        <article class="box" aria-labelledby="s2">
+          <h3 id="s2">Électricité du bâtiment</h3>
+          <p>Installation, maintenance et mise aux normes...</p>
+        </article>
+
+        <article class="box" aria-labelledby="s3">
+          <h3 id="s3">Systèmes énergétiques & climatiques</h3>
+          <p>Chauffage, climatisation et maintenance...</p>
+        </article>
+
+        <article class="box" aria-labelledby="s4">
+          <h3 id="s4">Carrosserie</h3>
+          <p>Réparation et préparation des véhicules...</p>
+        </article>
+
+        <article class="box" aria-labelledby="s5">
+          <h3 id="s5">Commerce</h3>
+          <p>Techniques de vente, gestion et communication...</p>
+        </article>
+
+        <article class="box" aria-labelledby="s6">
+          <h3 id="s6">Comptabilité</h3>
+          <p>Gestion et optimisation des flux financiers...</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="our-goal" aria-labelledby="objectif">
+      <div class="left">
+        <span>OBJECTIFS SPÉCIFIQUES</span>
+        <h2 id="objectif">D’APPRENTISSAGE À DÉTERMINER AVEC VOUS</h2>
+        <a class="cta" href="Inscription/">Inscription</a>
+      </div>
+      <div class="right">
+        <p>NOS SERVICES</p>
+        <p>Nous proposons un accompagnement éducatif personnalisé...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" role="contentinfo">
+    <h2 class="title">Let's contact</h2>
+    <div class="contact">
+      <div class="class-form">
+        <h3>GET A FREE CASE EVALUATION TODAY</h3>
+        <h4>AVAILABLE 24 HOURS A DAY !</h4>
+        <form action="#" method="post" novalidate>
+          <label for="name">Nom</label>
+          <input id="name" name="name" type="text" placeholder="Entrez votre nom" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="Entrez un email valide" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" placeholder="Votre message" required></textarea>
+
+          <button type="submit">Envoyer</button>
+        </form>
+      </div>
+
+      <div class="address">
+        <iframe
+          title="Localisation du centre sur Google Maps"
+          src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1788.9051338797904!2d43.146472988125375!3d11.57923604169725!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sfr!2sdj!4v1757257050467!5m2!1sfr!2sdj"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+
+    <div class="end">
+      © <span id="year"></span> Centre de formation de stade — Tous droits réservés
+    </div>
+  </footer>
+
+  <script>
+    // montre l'année courante dans le footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // menu toggle (mobile) : gère aria-expanded et la classe .open
+    const navToggle = document.querySelector('.nav-toggle');
+    const primaryNav = document.getElementById('primary-navigation');
+    navToggle.addEventListener('click', function () {
+      const expanded = this.getAttribute('aria-expanded') === 'true';
+      this.setAttribute('aria-expanded', String(!expanded));
+      primaryNav.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
